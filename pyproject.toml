@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "GoogleP9"
+version = "1.0.0"
+description = "GoogleP9 is an api of Google Photos APIs."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "utilsP9 @ git+https://github.com/lankahsu520/utilsP9.git",
+]
+
+[tool.setuptools]
+py-modules = [
+    "GoogleP9_api",
+]
